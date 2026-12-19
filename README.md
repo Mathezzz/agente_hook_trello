@@ -4,16 +4,16 @@ Serviço em **Python** e **Flask** que recebe eventos via webhook do **Trello**,
 
 ## Arquitetura e Estrutura
 
-- \main.py\ — Servidor Flask para recebimento de webhooks e orquestração do fluxo.
-- \config.py\ — Carregamento de variáveis de ambiente (\python-dotenv\).
-- \gent/\ — Cliente LLM (\llm_client.py\), prompts (\prompt.py\) e lógica de revisão (eviewer.py\).
-- \	rello/\ — Integração com a API REST do Trello (\client.py\) e parser de payloads (\parser.py\).
-- \logs/\ — Configuração de logging estruturado (\logger.py\).
-- \Dockerfile\ — Empacotamento da aplicação para execução em container.
+- `main.py` — Servidor Flask para recebimento de webhooks e orquestração do fluxo.
+- `config.py` — Carregamento de variáveis de ambiente (`python-dotenv`).
+- `agent/` — Cliente LLM (`llm_client.py`), prompts (`prompt.py`) e lógica de revisão (`reviewer.py`).
+- `trello/` — Integração com a API REST do Trello (`client.py`) e parser de payloads (`parser.py`).
+- `logs/` — Configuração de logging estruturado (`logger.py`).
+- `Dockerfile` — Empacotamento da aplicação para execução em container.
 
 ## Como executar
 
-\\ash
+```bash
 pip install -r requirements.txt
 python main.py
-\
+```
